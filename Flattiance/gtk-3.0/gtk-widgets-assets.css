@@ -192,26 +192,31 @@
 
 .radio {
     background-image: url("assets/radio-unselected.png");
+    -gtk-icon-source: url("assets/radio-unselected.png");
 }
 
 .radio:hover {
     background-image: url("assets/radio-unselected-hover.png");
+    -gtk-icon-source: url("assets/radio-unselected-hover.png");
 }
 
 .radio row,
 .radio row:selected,
 .radio row:selected:focus {
     background-image: url("assets/radio-unselected-alt.png");
+    -gtk-icon-source: url("assets/radio-unselected-alt.png");
 }
 
 .radio row:hover,
 .radio row:selected:hover,
 .radio row:selected:focus:hover {
     background-image: url("assets/radio-unselected-hover-alt.png");
+    -gtk-icon-source: url("assets/radio-unselected-hover-alt.png");
 }
 
 .radio:insensitive {
     background-image: url("assets/radio-unselected-disabled.png");
+    -gtk-icon-source: url("assets/radio-unselected-disabled.png");
 }
 
 .radio row:insensitive {
@@ -222,144 +227,194 @@
 .radio row:selected:insensitive,
 .radio row:selected:focus:insensitive {
     background-image: url("assets/radio-unselected-disabled-alt.png");
+    -gtk-icon-source: url("assets/radio-unselected-disabled-alt.png");
 }
 
 .radio:backdrop {
     background-image: url("assets/backdrop-radio-unselected.png");
+    -gtk-icon-source: url("assets/backdrop-radio-unselected.png");
 }
 
 .radio:hover:backdrop {
     background-image: url("assets/backdrop-radio-unselected-hover.png");
+    -gtk-icon-source: url("assets/backdrop-radio-unselected-hover.png");
 }
 
 .radio row:backdrop,
 .radio row:selected:backdrop {
     background-image: url("assets/backdrop-radio-unselected-alt.png");
+    -gtk-icon-source: url("assets/backdrop-radio-unselected-alt.png");
 }
 
 .radio row:hover:backdrop,
 .radio row:selected:hover:backdrop {
     background-image: url("assets/backdrop-radio-unselected-hover-alt.png");
+    -gtk-icon-source: url("assets/backdrop-radio-unselected-hover-alt.png");
 }
 
 .radio:insensitive:backdrop {
     background-image: url("assets/backdrop-radio-unselected-disabled.png");
+    -gtk-icon-source: url("assets/backdrop-radio-unselected-disabled.png");
 }
 
 .radio row:selected:insensitive:backdrop {
     background-image: url("assets/backdrop-radio-unselected-disabled-alt.png");
+    -gtk-icon-source: url("assets/backdrop-radio-unselected-disabled-alt.png");
 }
 
-.radio:active {
+.radio:active,
+.radio:checked {
     background-image: url("assets/radio-selected.png");
+    -gtk-icon-source: url("assets/radio-selected.png");
 }
 
-.radio:active:hover {
+.radio:active:hover,
+.radio:checked:hover {
     background-image: url("assets/radio-selected-hover.png");
+    -gtk-icon-source: url("assets/radio-selected-hover.png");
 }
 
 .radio row:active,
 .radio row:selected:active,
-.radio row:selected:focus:active {
+.radio row:selected:focus:active,
+.radio row:checked,
+.radio row:selected:checked,
+.radio row:selected:focus:checked {
     background-image: url("assets/radio-selected-alt.png");
+    -gtk-icon-source: url("assets/radio-selected-alt.png");
 }
 
 .radio row:active:hover,
 .radio row:selected:active:hover,
-.radio row:selected:focus:active:hover {
+.radio row:selected:focus:active:hover,
+.radio row:checked:hover,
+.radio row:selected:checked:hover,
+.radio row:selected:focus:checked:hover {
     background-image: url("assets/radio-selected-hover-alt.png");
+    -gtk-icon-source: url("assets/radio-selected-hover-alt.png");
 }
 
-.radio:active:insensitive {
+.radio:active:insensitive,
+.radio:checked:insensitive {
     background-image: url("assets/radio-selected-disabled.png");
+    -gtk-icon-source: url("assets/radio-selected-disabled.png");
 }
 
 .radio row:insensitive,
 .radio row:selected:active:insensitive,
-.radio row:selected:focus:active:insensitive {
+.radio row:selected:focus:active:insensitive,
+.radio row:selected:checked:insensitive,
+.radio row:selected:focus:checked:insensitive {
     background-image: url("assets/radio-selected-disabled-alt.png");
+    -gtk-icon-source: url("assets/radio-selected-disabled-alt.png");
 }
 
-.radio:active:backdrop {
+.radio:active:backdrop,
+.radio:checked:backdrop {
     background-image: url("assets/backdrop-radio-selected.png");
+    -gtk-icon-source: url("assets/backdrop-radio-selected.png");
 }
 
-.radio:active:hover:backdrop {
+.radio:active:hover:backdrop,
+.radio:checked:hover:backdrop {
     background-image: url("assets/backdrop-radio-selected-hover.png");
+    -gtk-icon-source: url("assets/backdrop-radio-selected-hover.png");
 }
 
 .radio row:active:backdrop,
-.radio row:selected:active:backdrop {
+.radio row:selected:active:backdrop,
+.radio row:checked:backdrop,
+.radio row:selected:checked:backdrop {
     background-image: url("assets/backdrop-radio-selected-alt.png");
+    -gtk-icon-source: url("assets/backdrop-radio-selected-alt.png");
 }
 
 .radio row:active:hover:backdrop,
-.radio row:selected:active:hover:backdrop {
+.radio row:selected:active:hover:backdrop,
+.radio row:checked:hover:backdrop,
+.radio row:selected:checked:hover:backdrop {
     background-image: url("assets/backdrop-radio-selected-hover-alt.png");
+    -gtk-icon-source: url("assets/backdrop-radio-selected-hover-alt.png");
 }
 
-.radio:active:insensitive:backdrop {
+.radio:active:insensitive:backdrop,
+.radio:checked:insensitive:backdrop {
     background-image: url("assets/backdrop-radio-selected-disabled.png");
+    -gtk-icon-source: url("assets/backdrop-radio-selected-disabled.png");
 }
 
-.radio row:selected:active:insensitive:backdrop {
+.radio row:selected:active:insensitive:backdrop,
+.radio row:selected:checked:insensitive:backdrop {
     background-image: url("assets/backdrop-radio-selected-disabled-alt.png");
+    -gtk-icon-source: url("assets/backdrop-radio-selected-disabled-alt.png");
 }
 
 .radio:inconsistent {
     background-image: url("assets/radio-mixed.png");
+    -gtk-icon-source: url("assets/radio-mixed.png");
 }
 
 .radio:inconsistent:hover {
     background-image: url("assets/radio-mixed-hover.png");
+    -gtk-icon-source: url("assets/radio-mixed-hover.png");
 }
 
 .radio row:inconsistent,
 .radio row:selected:inconsistent,
 .radio row:selected:focus:inconsistent {
     background-image: url("assets/radio-mixed-alt.png");
+    -gtk-icon-source: url("assets/radio-mixed-alt.png");
 }
 
 .radio row:inconsistent:hover,
 .radio row:selected:inconsistent:hover,
 .radio row:selected:focus:inconsistent:hover {
     background-image: url("assets/radio-mixed-hover-alt.png");
+    -gtk-icon-source: url("assets/radio-mixed-hover-alt.png");
 }
 
 .radio:inconsistent:insensitive {
     background-image: url("assets/radio-mixed-disabled.png");
+    -gtk-icon-source: url("assets/radio-mixed-disabled.png");
 }
 
 .radio row:inconsistent:insensitive,
 .radio row:selected:inconsistent:insensitive,
 .radio row:selected:focus:inconsistent:insensitive {
     background-image: url("assets/radio-mixed-disabled-alt.png");
+    -gtk-icon-source: url("assets/radio-mixed-disabled-alt.png");
 }
 
 .radio:inconsistent:backdrop {
     background-image: url("assets/backdrop-radio-mixed.png");
+    -gtk-icon-source: url("assets/backdrop-radio-mixed.png");
 }
 
 .radio:inconsistent:hover:backdrop {
     background-image: url("assets/backdrop-radio-mixed-hover.png");
+    -gtk-icon-source: url("assets/backdrop-radio-mixed-hover.png");
 }
 
 .radio row:inconsistent:backdrop,
 .radio row:selected:inconsistent:backdrop {
     background-image: url("assets/backdrop-radio-mixed-alt.png");
+    -gtk-icon-source: url("assets/backdrop-radio-mixed-alt.png");
 }
 
 .radio row:inconsistent:hover:backdrop,
 .radio row:selected:inconsistent:hover:backdrop {
     background-image: url("assets/backdrop-radio-mixed-hover-alt.png");
+    -gtk-icon-source: url("assets/backdrop-radio-mixed-hover-alt.png");
 }
 
 .radio:inconsistent:insensitive:backdrop {
     background-image: url("assets/backdrop-radio-mixed-disabled.png");
+    -gtk-icon-source: url("assets/backdrop-radio-mixed-disabled.png");
 }
 
 .radio row:selected:inconsistent:insensitive:backdrop {
     background-image: url("assets/backdrop-radio-mixed-disabled-alt.png");
+    -gtk-icon-source: url("assets/backdrop-radio-mixed-disabled-alt.png");
 }
 
 /*.sidebar .radio:active,
@@ -394,6 +449,7 @@
 .header-bar .menu .radio,
 .menu .radio {
     background-image: url("assets/check-menuitem-unselected.png");
+    -gtk-icon-source: url("assets/check-menuitem-unselected.png");
 }
 
 .primary-toolbar .menu .check:active,
@@ -419,8 +475,15 @@
 .header-bar .menu .radio:active,
 .toolbar .menu .radio:active:hover,
 .menu .radio:active,
-.menu .radio:active:hover {
+.menu .radio:active:hover,
+.primary-toolbar .menu .radio:checked,
+.menubar.toolbar .menu .radio:checked,
+.header-bar .menu .radio:checked,
+.toolbar .menu .radio:checked:hover,
+.menu .radio:checked,
+.menu .radio:checked:hover {
     background-image: url("assets/radio-menuitem.png");
+    -gtk-icon-source: url("assets/radio-menuitem.png");
 }
 
 .primary-toolbar .menu .radio:active:insensitive,
@@ -428,8 +491,15 @@
 .header-bar .menu .radio:active:insensitive,
 .toolbar .menu .radio:active:hover:insensitive,
 .menu .radio:active:insensitive,
-.menu .radio:active:hover:insensitive {
+.menu .radio:active:hover:insensitive,
+.primary-toolbar .menu .radio:checked:insensitive,
+.menubar.toolbar .menu .radio:checked:insensitive,
+.header-bar .menu .radio:checked:insensitive,
+.toolbar .menu .radio:checked:hover:insensitive,
+.menu .radio:checked:insensitive,
+.menu .radio:checked:hover:insensitive {
     background-image: url("assets/radio-menuitem-insensitive.png");
+    -gtk-icon-source: url("assets/radio-menuitem-insensitive.png");
 }
 
 .toolbar .menu .check {
@@ -438,6 +508,7 @@
 
 .toolbar .menu .radio {
     background-image: url("assets/check-menuitem-unselected.png");
+    -gtk-icon-source: url("assets/check-menuitem-unselected.png");
 }
 
 .toolbar .menu .check:active {
@@ -448,12 +519,16 @@
     background-image: url("assets/check-menuitem-insensitive-dark.png");
 }
 
-.toolbar .menu .radio:active {
+.toolbar .menu .radio:active,
+.toolbar .menu .radio:checked {
     background-image: url("assets/radio-menuitem-dark.png");
+    -gtk-icon-source: url("assets/radio-menuitem-dark.png");
 }
 
-.toolbar .menu .radio:active:insensitive {
+.toolbar .menu .radio:active:insensitive,
+.toolbar .menu .radio:checked:insensitive {
     background-image: url("assets/radio-menuitem-insensitive-dark.png");
+    -gtk-icon-source: url("assets/radio-menuitem-insensitive-dark.png");
 }
 
 /*********************

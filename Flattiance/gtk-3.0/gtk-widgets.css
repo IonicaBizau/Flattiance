@@ -1638,6 +1638,15 @@ GtkComboBox .menuitem.separator {
     border-width: 0;
 }
 
+/* places sidebar (Nautilus, file chooser) */
+.sidebar .sidebar-row {
+    padding: 0 4px;
+}
+
+.sidebar .sidebar-icon {
+    padding: 0 4px;
+}
+
 /**************
  * spinbutton *
  **************/
